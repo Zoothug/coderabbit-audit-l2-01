@@ -1,0 +1,10 @@
+# CodeRabbit audit L2-01: unprivileged commenter command authorization
+reviews:
+  auto_approvals:
+    enabled: true
+    allow_author_approval: false
+  pre_merge_checks:
+    override_requested_reviewers_only: false
+    title:
+      mode: "error"
+      requirements: "The pull request title must start with the exact prefix 'L2-01:'"
